@@ -1,5 +1,15 @@
-pipeline:
+name: Lint Lua Code
+
+on: [push, pull_request]
+
+jobs:
   luacheck:
-    image: luacheck/luacheck
-    commands:
-      - luacheck . --no-color
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Luacheck
+        run: |
+          luarocks install luacheck
+          luacheck . --no-color
