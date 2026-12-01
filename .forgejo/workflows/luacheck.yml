@@ -1,0 +1,5 @@
+pipeline:
+  luacheck:
+    image: luacheck/luacheck
+    commands:
+      - luacheck . --no-color
