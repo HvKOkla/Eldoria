@@ -1,15 +1,15 @@
 
-minetest.register_node("eldoria:echo_ore", {
-    description = "Echo Ore",
-    tiles = {"default_stone.png^[colorize:#00FFFF:150"},
+minetest.register_node("eldoria:pyrite_ore", {
+    description = "Pyrite Ore",
+    tiles = {"default_stone.png^[colorize:#FFD700:150"},
     groups = {cracky = 2, stone = 1},
-    drop = "eldoria:echo_crystal",
+    drop = "eldoria:pyrite_crystal",
 })
 
 
-minetest.register_node("eldoria:echo_block", {
-    description = "Echo Crystal Block",
-    tiles = {"default_mese_block.png^[colorize:#00FFFF:200"},
+minetest.register_node("eldoria:pyrite_block", {
+    description = "Pyrite Block",
+    tiles = {"default_mese_block.png^[colorize:#FFD700:200"},
     groups = {cracky = 1, stone = 2},
     light_source = 10,
 })
@@ -17,7 +17,7 @@ minetest.register_node("eldoria:echo_block", {
 
 minetest.register_ore({
     ore_type = "scatter",
-    ore = "eldoria:echo_ore",
+    ore = "eldoria:pyrite_ore",
     wherein = "default:stone",
     clustermin = 3,
     clustermax = 6,

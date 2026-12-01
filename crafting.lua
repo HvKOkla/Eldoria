@@ -1,26 +1,26 @@
 
 minetest.register_craft({
     type = "cooking",
-    output = "eldoria:echo_crystal",
-    recipe = "eldoria:echo_ore",
+    output = "eldoria:pyrite_crystal",
+    recipe = "eldoria:pyrite_ore",
     cooktime = 10,
 })
 
 
 minetest.register_craft({
-    output = "eldoria:echo_block",
+    output = "eldoria:pyrite_block",
     recipe = {
-        {"eldoria:echo_crystal", "eldoria:echo_crystal", "eldoria:echo_crystal"},
-        {"eldoria:echo_crystal", "eldoria:echo_crystal", "eldoria:echo_crystal"},
-        {"eldoria:echo_crystal", "eldoria:echo_crystal", "eldoria:echo_crystal"},
+        {"eldoria:pyrite_crystal", "eldoria:pyrite_crystal", "eldoria:pyrite_crystal"},
+        {"eldoria:pyrite_crystal", "eldoria:pyrite_crystal", "eldoria:pyrite_crystal"},
+        {"eldoria:pyrite_crystal", "eldoria:pyrite_crystal", "eldoria:pyrite_crystal"},
     }
 })
 
 
 minetest.register_craft({
-    output = "eldoria:echo_pickaxe",
+    output = "eldoria:pyrite_pickaxe",
     recipe = {
-        {"eldoria:echo_crystal", "eldoria:echo_crystal", "eldoria:echo_crystal"},
+        {"eldoria:pyrite_crystal", "eldoria:pyrite_crystal", "eldoria:pyrite_crystal"},
         {"", "default:stick", ""},
         {"", "default:stick", ""},
     }
@@ -28,10 +28,10 @@ minetest.register_craft({
 
 
 minetest.register_craft({
-    output = "eldoria:echo_sword",
+    output = "eldoria:pyrite_sword",
     recipe = {
-        {"eldoria:echo_crystal"},
-        {"eldoria:echo_crystal"},
+        {"eldoria:pyrite_crystal"},
+        {"eldoria:pyrite_crystal"},
         {"default:stick"},
     }
 })

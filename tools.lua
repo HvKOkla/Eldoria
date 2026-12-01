@@ -1,13 +1,13 @@
 
-minetest.register_craftitem("eldoria:echo_crystal", {
-    description = "Echo Crystal",
-    inventory_image = "default_mese_crystal.png^[colorize:#00FFFF:200",
+minetest.register_craftitem("eldoria:pyrite_crystal", {
+    description = "Pyrite Crystal",
+    inventory_image = "default_mese_crystal.png^[colorize:#FFD700:200",
 })
 
 
-minetest.register_tool("eldoria:echo_pickaxe", {
-    description = "Echo Pickaxe",
-    inventory_image = "default_tool_mesepick.png^[colorize:#00FFFF:200",
+minetest.register_tool("eldoria:pyrite_pickaxe", {
+    description = "Pyrite Pickaxe",
+    inventory_image = "default_tool_mesepick.png^[colorize:#FFD700:200",
     tool_capabilities = {
         full_punch_interval = 0.5,
         max_drop_level = 1,
@@ -18,9 +18,9 @@ minetest.register_tool("eldoria:echo_pickaxe", {
 })
 
 
-minetest.register_tool("eldoria:echo_sword", {
-    description = "Echo Sword",
-    inventory_image = "default_tool_mesepick.png^[colorize:#00FFFF:200",
+minetest.register_tool("eldoria:pyrite_sword", {
+    description = "Pyrite Sword",
+    inventory_image = "default_tool_mesepick.png^[colorize:#FFD700:200",
     tool_capabilities = {
         full_punch_interval = 0.8,
         max_drop_level = 1,
