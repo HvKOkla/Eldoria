@@ -1,4 +1,3 @@
-
 minetest.register_node("eldoria:pyrite_ore", {
     description = "Pyrite Ore",
     tiles = {"default_stone.png^[colorize:#FFD700:150"},
@@ -6,14 +5,12 @@ minetest.register_node("eldoria:pyrite_ore", {
     drop = "eldoria:pyrite_crystal",
 })
 
-
 minetest.register_node("eldoria:pyrite_block", {
     description = "Pyrite Block",
     tiles = {"default_mese_block.png^[colorize:#FFD700:200"},
-    groups = {cracky = 1, stone = 2},
+    groups = {cracky = 2, stone = 2},
     light_source = 10,
 })
-
 
 minetest.register_ore({
     ore_type = "scatter",
