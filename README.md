@@ -20,7 +20,7 @@ Here is what is coming next to Eldoria:
 - [ ] **Custom Textures**: Unique 16x16 pixel art for ores, tools, and blocks (replacing the default colored textures).
 - [ ] **Modern HUD**: Dynamic health/shield bars and a minimap inspired by Fortnite.
 - [ ] **Armor Set**: A full Pyrite armor set with unique properties.
-- [ ] **New Mechanics**: [Add your future ideas here, e.g., special abilities, new biomes, etc.]
+
 
 ## 🛠️ Installation
 
