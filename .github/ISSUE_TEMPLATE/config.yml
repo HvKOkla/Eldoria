@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug or request a feature
+    url: https://codeberg.org/HvK_Okla/Eldoria/issues
+    about: Please use the official issue tracker on Codeberg. Issues and PRs are only handled there.
