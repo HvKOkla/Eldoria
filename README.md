@@ -1,3 +1,4 @@
+# 🌍 Eldoria
 
 **Eldoria** is an evolving mod for [Luanti](https://www.luanti.org/) (formerly Minetest) that blends the classic blocky survival of *Minecraft* with the fast-paced, modern action of *Fortnite*.
 
@@ -12,17 +13,19 @@
 * **Pyrite Combat & Tools**:
   * *Pickaxe*: Extremely fast, built for quick resource gathering.
   * *Sword*: A high-damage weapon designed for rapid strikes.
+* **Modern HUD**: A custom Heads-Up Display featuring a dynamic Health bar and a Fortnite-style Shield system. 
+* **Developer API**: A clean Lua API allowing other mods to interact with the Eldoria systems. See [API.md](API.md) for more details.
 * **Instant Kits**: Drop into the action quickly with the `/kit_pyrite` command!
 
 ## 🚧 Planned Features (Roadmap)
 
 Here is what is coming next to Eldoria:
 - [ ] **Custom Textures**: Unique 16x16 pixel art for ores, tools, and blocks (replacing the default colored textures).
-- [ ] **Modern HUD**: Dynamic health/shield bars and a minimap inspired by Fortnite.
+- [ ] **HUD Textures**: Custom UI images for the health and shield bars.
+- [ ] **Minimap**: A custom minimap integrated into the HUD.
 - [ ] **Armor Set**: A full Pyrite armor set with unique properties.
 
-
-## 🛠️ Installation
+## Installation
 
 1. Download the contents of this repository.
 2. Extract the folder and ensure it is named `eldoria`.
@@ -38,7 +41,13 @@ Here is what is coming next to Eldoria:
 
 ## 💻 Commands
 
-* `/kit_pyrite` : Instantly receive the complete Pyrite starter kit (Sword, Pickaxe, and Blocks). Perfect for testing or jumping straight into the action.
+* `/kit_pyrite` : Instantly receive the complete Pyrite starter kit (Sword, Pickaxe, and Blocks). 
+* `/shield` : Gives the player 50 shield points (for testing purposes).
+* `/clear_shield` : Removes all shield points (for testing purposes).
+
+## 📚 Documentation
+
+* [Developer API](API.md) — Learn how to interact with Eldoria's shield system.
 
 ## 📄 License
 
