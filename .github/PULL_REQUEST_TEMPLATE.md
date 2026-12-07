@@ -1,12 +1,22 @@
-## ATTENTION: This is a Mirror Repository
+<!-- 
+  ⚠️ This is a Pull Request Template. 
+  It will be automatically shown to anyone opening a PR on GitHub.
+-->
 
-Thank you very much for your contribution!
+# 🛑 STOP! This is a Read-Only Mirror
 
-However, this GitHub repository is a **read-only mirror**. 
-All Pull Requests (PRs) must be submitted to the official repository hosted on **Codeberg**.
+Thank you for your interest in contributing to **Eldoria**! 
 
-👉 **[Click here to submit your PR on Codeberg](https://codeberg.org/HvK_Okla/Eldoria/pulls)**
+However, this repository on GitHub is just a **mirror**. Any Pull Request opened here will be automatically closed without review.
 
-*Note: Codeberg accounts do not require personal data or tracking; it is 100% open-source and privacy-friendly. Please submit your PR there!*
+### 👉 Please submit your PR on Codeberg instead!
 
-*(Any PR opened here on GitHub will be automatically closed).*
+The official development happens exclusively on Codeberg. 
+
+**[🔗 Click here to open your Pull Request on Codeberg](https://codeberg.org/HvK_Okla/Eldoria/pulls)**
+
+### 💡 Why Codeberg?
+Codeberg is a non-profit, privacy-friendly, and 100% open-source platform. Unlike GitHub, it doesn't track you, doesn't require personal data, and is completely free of AI-training scraping.
+
+---
+*By submitting your PR on Codeberg, you help keep open-source development ethical and independent. Thank you for your understanding!* 🚀
