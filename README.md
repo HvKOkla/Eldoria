@@ -15,6 +15,7 @@
 * **Modern HUD**: A custom Heads-Up Display featuring a dynamic Health bar and a Fortnite-style Shield system. 
 * **Developer API**: A clean Lua API allowing other mods to interact with the Eldoria systems. See [API.md](API.md) for more details.
 * **Instant Kits**: Drop into the action quickly with the `/kit_pyrite` command!
+* **Built-in Map Editor (`eldoriaEdit`)**: A lightweight, custom in-game tool (included in `mods/`) to easily select, save, and paste structures (`.mts` schematics) for map making.
 
 ## 🚧 Planned Features (Roadmap)
 
