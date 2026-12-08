@@ -34,7 +34,6 @@ def generate_bar(filename, color_start, color_end, bg_color=(0, 0, 0, 180)):
     
     img_fill.putalpha(mask)
     img_fill.save(f"../textures/{filename}_fill.png")
-    print(f"✅ {filename}_bg.png et {filename}_fill.png générés.")
 
 
 
@@ -42,5 +41,3 @@ generate_bar("eldoria_hud_health", (50, 205, 50), (0, 100, 0))
 
 
 generate_bar("eldoria_hud_shield", (0, 191, 255), (0, 0, 139))
-
-print("✨ Terminé ! Les images sont dans le dossier textures/.")
