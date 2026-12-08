@@ -6,6 +6,7 @@ import subprocess
 import sys
 import os
 
+
 GREEN = "\033[92m"
 RED = "\033[91m"
 YELLOW = "\033[93m"
@@ -20,7 +21,7 @@ def run_command(command, cwd=None):
 
 def main():
     base_path = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    print(f"🚀 Starting deployment process for Eldoria...\n")
+    print(f"Starting deployment process for Eldoria...\n")
 
     
     print("--- STEP 1: Verifying mod integrity ---")
@@ -29,60 +30,60 @@ def main():
         success, output = run_command(f"py {check_script}", cwd=base_path)
         print(output)
         if not success:
-            print(f"{RED}❌ Deployment aborted: Check script found errors.{RESET}")
+            print(f"{RED}[ERROR] Deployment aborted: Check script found errors.{RESET}")
             sys.exit(1)
     else:
-        print(f"{YELLOW}⚠️ check_mod.py not found. Skipping verification.{RESET}")
+        print(f"{YELLOW}[WARNING] check_mod.py not found. Skipping verification.{RESET}")
 
-    # ÉTAPE 2 : Demander le message de commit
+    
     print("\n--- STEP 2: Git Commit ---")
     commit_msg = input(f"{YELLOW}Enter your commit message (or press Enter for default): {RESET}")
     if not commit_msg.strip():
         commit_msg = "chore: auto-deploy update"
 
-    # ÉTAPE 3 : Ajouter et Commit
-    print(f"\n📦 Staging and committing files...")
+ 
+    print(f"\nStaging and committing files...")
     run_command("git add .", cwd=base_path)
     success, output = run_command(f'git commit -m "{commit_msg}"', cwd=base_path)
     
     if not success:
         if "nothing to commit" in output:
-            print(f"{YELLOW}⚠️ Nothing new to commit. Working tree clean.{RESET}")
+            print(f"{YELLOW}[WARNING] Nothing new to commit. Working tree clean.{RESET}")
         else:
-            print(f"{RED}❌ Commit failed:\n{output}{RESET}")
+            print(f"{RED}[ERROR] Commit failed:\n{output}{RESET}")
             sys.exit(1)
     else:
-        print(f"{GREEN}✅ Commit successful.{RESET}")
+        print(f"{GREEN}[SUCCESS] Commit successful.{RESET}")
 
     
-    print(f"\n☁️ Pushing to Codeberg (origin)...")
+    print(f"\nPushing to Codeberg (origin)...")
     success, output = run_command("git push origin main", cwd=base_path)
     
     
     if not success and "Credentials are incorrect" in output:
-        print(f"{YELLOW}⚠️ Codeberg auth bug detected. Retrying...{RESET}")
+        print(f"{YELLOW}[WARNING] Codeberg auth bug detected. Retrying...{RESET}")
         success, output = run_command("git push origin main", cwd=base_path)
         
     if not success:
-        print(f"{RED}❌ Push to Codeberg failed:\n{output}{RESET}")
+        print(f"{RED}[ERROR] Push to Codeberg failed:\n{output}{RESET}")
         sys.exit(1)
-    print(f"{GREEN}✅ Successfully pushed to Codeberg.{RESET}")
+    print(f"{GREEN}[SUCCESS] Successfully pushed to Codeberg.{RESET}")
 
     
-    print(f"\n🪞 Updating GitHub mirror...")
+    print(f"\nUpdating GitHub mirror...")
     mirror_path = os.path.join(os.path.expanduser("~"), "Projets", "Eldoria.git")
     
     if os.path.exists(mirror_path):
         run_command("git fetch -p origin", cwd=mirror_path)
         success, output = run_command("git push --mirror", cwd=mirror_path)
         if not success:
-            print(f"{RED} Mirror push failed:\n{output}{RESET}")
+            print(f"{RED}[ERROR] Mirror push failed:\n{output}{RESET}")
             sys.exit(1)
-        print(f"{GREEN} GitHub mirror updated successfully.{RESET}")
+        print(f"{GREEN}[SUCCESS] GitHub mirror updated successfully.{RESET}")
     else:
-        print(f"{YELLOW} Mirror repository not found at {mirror_path}. Skipping.{RESET}")
+        print(f"{YELLOW}[WARNING] Mirror repository not found at {mirror_path}. Skipping.{RESET}")
 
-    print(f"\n{GREEN} Deployment complete! Eldoria is up to date everywhere.{RESET}")
+    print(f"\n{GREEN}[SUCCESS] Deployment complete! Eldoria is up to date everywhere.{RESET}")
 
 if __name__ == "__main__":
     main()
