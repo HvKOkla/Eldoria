@@ -1,3 +1,7 @@
+# Copyright 2026 HvK_Okla
+# Licensed under the Apache License, Version 2.0
+# See the LICENSE file in the tools/ directory for details.
+
 import subprocess
 import sys
 import os

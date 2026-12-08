@@ -53,7 +53,7 @@ Here is what is coming next to Eldoria:
 This project uses a dual-licensing model:
 *   **Source Code:** Licensed under the **GNU GPLv3** (see [LICENSE](LICENSE)).
 *   **Assets (Textures/Sounds):** Licensed under **CC BY-NC-SA 4.0** for the Luanti community. Commercial use requires a paid license. See [ASSETS_LICENSE.md](ASSETS_LICENSE.md) for details.
-
+*   **The Python scripts in this directory are licensed under the Apache License 2.0.
 Please also read our [AI Policy](AI_POLICY.md) regarding the use of this code for AI training.
 
 ## Author
