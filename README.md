@@ -49,8 +49,10 @@ Here is what is coming next to Eldoria:
 * [Developer API](API.md) — Learn how to interact with Eldoria's shield system.
 
 ## 📄 License
+This mod is licensed under the **GNU General Public License v3.0 (GPLv3)**. 
+You are free to use, modify, and distribute it, provided that any derivative work is also open-source under the same license. See the [LICENSE](LICENSE) file for more details.
 
-This mod is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute it.
+Please also read our [AI Policy](AI_POLICY.md) regarding the use of this code for AI training.
 
 ## Author
 

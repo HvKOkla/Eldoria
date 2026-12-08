@@ -1,3 +1,6 @@
+-- Eldoria - Copyright (C) 2026 HvK_Okla
+-- This file is part of Eldoria, licensed under the GNU GPLv3.
+-- See the LICENSE file for more information.
 
 minetest.register_chatcommand("kit_pyrite", {
     description = "Get the Pyrite starter kit",

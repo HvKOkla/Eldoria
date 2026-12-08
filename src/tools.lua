@@ -1,3 +1,7 @@
+-- Eldoria - Copyright (C) 2026 HvK_Okla
+-- This file is part of Eldoria, licensed under the GNU GPLv3.
+-- See the LICENSE file for more information.
+
 minetest.register_craftitem("eldoria:pyrite_crystal", {
     description = "Pyrite Crystal",
     inventory_image = "default_mese_crystal.png^[colorize:#FFD700:200",

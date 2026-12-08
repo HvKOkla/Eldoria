@@ -1,3 +1,6 @@
+-- Eldoria - Copyright (C) 2026 HvK_Okla
+-- This file is part of Eldoria, licensed under the GNU GPLv3.
+-- See the LICENSE file for more information.
 
 eldoria = eldoria or {}
 eldoria.players = eldoria.players or {}

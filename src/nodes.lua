@@ -1,3 +1,7 @@
+-- Eldoria - Copyright (C) 2026 HvK_Okla
+-- This file is part of Eldoria, licensed under the GNU GPLv3.
+-- See the LICENSE file for more information.
+
 minetest.register_node("eldoria:pyrite_ore", {
     description = "Pyrite Ore",
     tiles = {"default_stone.png^[colorize:#FFD700:150"},
