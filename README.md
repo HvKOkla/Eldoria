@@ -49,8 +49,10 @@ Here is what is coming next to Eldoria:
 * [Developer API](API.md) — Learn how to interact with Eldoria's shield system.
 
 ## 📄 License
-This mod is licensed under the **GNU General Public License v3.0 (GPLv3)**. 
-You are free to use, modify, and distribute it, provided that any derivative work is also open-source under the same license. See the [LICENSE](LICENSE) file for more details.
+
+This project uses a dual-licensing model:
+*   **Source Code:** Licensed under the **GNU GPLv3** (see [LICENSE](LICENSE)).
+*   **Assets (Textures/Sounds):** Licensed under **CC BY-NC-SA 4.0** for the Luanti community. Commercial use requires a paid license. See [ASSETS_LICENSE.md](ASSETS_LICENSE.md) for details.
 
 Please also read our [AI Policy](AI_POLICY.md) regarding the use of this code for AI training.
 
