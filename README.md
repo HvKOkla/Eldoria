@@ -1,9 +1,8 @@
-# 🌍 Eldoria
 
 **Eldoria** is an evolving mod for [Luanti](https://www.luanti.org/) (formerly Minetest) that blends the classic blocky survival of *Minecraft* with the fast-paced, modern action of *Fortnite*.
 
-> ⚠️ **Status: Work in Progress (WIP)**
-> This mod is currently under active development. New features, mechanics, and textures will be added over time!
+> ⚠️ **Status: Alpha (v0.2.0)**
+> This mod is currently in active development. The core systems (API, HUD, Shield) are functional, but textures are placeholders and features are subject to change.
 
 ## Current Features
 
